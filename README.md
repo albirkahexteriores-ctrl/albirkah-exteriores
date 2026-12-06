@@ -1,21 +1,18 @@
-# Albirkah Exteriores — sitio web
+# Albirkah Exteriores — sitio web (estructura plana)
 
-Sitio estático en HTML, CSS y JavaScript, preparado para GitHub Pages y dominio propio.
+Esta versión está adaptada a los archivos que ya aparecen en el directorio principal del repositorio GitHub.
+
+## Archivos
+- `index.html`: portada.
+- `styles.css`: estilos visuales.
+- `main.js`: navegación y enlaces de contacto.
+- `config.js`: datos de WhatsApp y correo.
+- `construcción.html`, `reparación-remodelación.html`, `mantenimiento.html`: páginas de servicios.
+- `robots.txt`, `sitemap.xml`, `404.html`: archivos técnicos.
 
 ## Antes de publicar
-1. Completar `assets/config.js` con el WhatsApp oficial (formato internacional, solo dígitos) y el correo comercial.
-2. Reemplazar las imágenes de demostración por fotografías originales autorizadas de trabajos de Albirkah.
-3. Confirmar cobertura geográfica, datos de contacto, servicios y textos técnicos.
-4. Revisar las URLs canónicas y el dominio final (www o sin www) para que coincidan con la configuración DNS.
-5. Activar GitHub Pages desde Settings → Pages, usando la rama `main` y la carpeta raíz.
-6. Configurar el dominio personalizado en GitHub Pages y publicar los registros DNS indicados por GitHub. No cambiar los DNS del sitio actual hasta validar el nuevo.
-
-## SEO incluido
-- Títulos y metadescripciones por página.
-- Canonical URLs.
-- Sitemap XML y robots.txt.
-- Datos estructurados básicos `HomeAndConstructionBusiness`.
-- Diseño responsive y estructura semántica.
-
-## Importante
-El sitio es una primera versión de desarrollo. No contiene formularios conectados a un servidor, analítica ni verificación de Google Search Console. El botón de WhatsApp queda pendiente de completar en `assets/config.js`. Las imágenes remotas son ilustrativas y deben reemplazarse por material real antes de producción.
+1. Completar `config.js` con WhatsApp y correo oficiales.
+2. Reemplazar las imágenes ilustrativas por fotografías reales autorizadas.
+3. Confirmar textos, servicios y zonas atendidas.
+4. Activar GitHub Pages desde Settings → Pages, rama `principal` y carpeta `/ (root)` si esa es la rama predeterminada del repositorio.
+5. No cambiar DNS del dominio actual hasta probar la versión de GitHub Pages.
