@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.albirkah-exteriores.com.ar/sitemap.xml
+Sitemap: https://albirkahexteriores-ctrl.github.io/albirkah-exteriores/sitemap.xml
