@@ -12,3 +12,12 @@
 .contact .contact-actions .button{min-height:50px}
 .contact-unconfigured{opacity:.58;cursor:not-allowed;pointer-events:none}
 @media(max-width:520px){.brand-wordmark{font-size:12px}.brand-wordmark small{font-size:8px}}
+
+.brand-logo{display:block;width:210px;height:auto;max-height:78px;object-fit:contain}
+.footer-logo{width:150px;max-height:58px}
+.contact .section-kicker{color:#315A63!important;font-weight:700;letter-spacing:.16em}
+.contact-panel h2{color:#171717}
+.contact-panel h2 span{color:#23616a}
+.contact-panel p{color:#526b70}
+.contact-actions small{color:#526b70}
+@media(max-width:700px){.brand-logo{width:164px;max-height:64px}.footer-logo{width:130px}}
