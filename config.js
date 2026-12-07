@@ -1,6 +1,6 @@
-/* Complete these verified contact details before launch. */
+/* Contact details published in Albirkah's own public Wix website. */
 window.ALBIRKAH_CONFIG = {
-  whatsapp: "", // International format, digits only. Example: 54911XXXXXXXX
-  email: "",    // Official contact email
+  whatsapp: "5491141671674",
+  email: "info@albirkah-exteriores.com",
   serviceArea: "Moreno, Zona Oeste y Gran Buenos Aires"
 };
