@@ -52,3 +52,31 @@
 .news-card p:not(.section-kicker){color:#526875;line-height:1.7}
 .news-card .text-link{margin-top:auto;padding-top:18px}
 @media(max-width:760px){.news-grid{grid-template-columns:1fr}.news-card{min-height:0}}
+
+
+/* Pulido visual y prevención de desbordes en pantallas intermedias */
+img{max-width:100%}
+.gallery-grid{align-items:stretch}
+.gallery-grid figure{min-width:0;overflow:hidden;border:1px solid rgba(49,90,99,.12)}
+.gallery-grid img{transition:transform .35s ease}
+.gallery-grid figure:hover img{transform:scale(1.025)}
+.gallery-grid figcaption{line-height:1.45;min-height:48px}
+.gallery-block .button{margin-top:4px}
+.news-card{min-width:0}
+.news-card h3{overflow-wrap:anywhere}
+.news-card .text-link{line-height:1.5}
+.project{min-width:0;overflow:hidden}
+.project-photo{object-fit:cover}
+@media(max-width:760px){
+  .section-wrap{padding-left:7vw;padding-right:7vw}
+  .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .gallery-grid img{height:210px}
+  .news-grid{grid-template-columns:1fr}
+}
+@media(max-width:540px){
+  .gallery-grid{grid-template-columns:1fr}
+  .gallery-grid img{height:250px}
+  .gallery-block{padding-top:28px}
+  .gallery-block h3{font-size:26px}
+  .news-card{padding:25px}
+}
