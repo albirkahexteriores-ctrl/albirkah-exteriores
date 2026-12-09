@@ -80,3 +80,21 @@ img{max-width:100%}
   .gallery-block h3{font-size:26px}
   .news-card{padding:25px}
 }
+
+
+/* Identidad oficial: logo circular original, marca y contactos visibles */
+.brand{gap:12px;letter-spacing:.08em}
+.brand-logo{width:66px;height:66px;max-height:none;object-fit:contain;flex:0 0 auto}
+.brand-name{display:block;font:700 13px/1.2 "DM Sans",sans-serif;letter-spacing:.13em;color:#172b2e;white-space:nowrap}
+.brand-name small{display:inline;color:#52777b;font:500 12px/1.2 "DM Sans",sans-serif;letter-spacing:.12em}
+.footer-logo{width:58px;height:58px;max-height:none}
+.footer .brand{gap:10px}
+.contact-phone{font-size:13px;font-weight:600;color:#315A63;text-decoration:underline;text-underline-offset:4px}
+.contact-actions .email-link{color:#315A63;overflow-wrap:anywhere}
+.footer a{color:inherit}
+@media(max-width:700px){
+  .brand-logo{width:54px;height:54px}
+  .brand-name{font-size:11px;letter-spacing:.1em}
+  .brand-name small{font-size:10px}
+  .footer-logo{width:50px;height:50px}
+}
